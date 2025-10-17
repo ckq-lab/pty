@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷游戏</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="game-header">
+            <h1>🎯 扫雷游戏</h1>
+            <div class="game-info">
+                <div class="info-item">
+                    <span class="label">地雷数:</span>
+                    <span class="value" id="mine-count">10</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">时间:</span>
+                    <span class="value" id="timer">000</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="game-controls">
+            <button id="new-game" class="btn btn-primary">🔄 新游戏</button>
+            <div class="difficulty-selector">
+                <button class="btn btn-difficulty active" data-difficulty="easy">简单</button>
+                <button class="btn btn-difficulty" data-difficulty="medium">中等</button>
+                <button class="btn btn-difficulty" data-difficulty="hard">困难</button>
+            </div>
+        </div>
+
+        <div class="game-status">
+            <div id="game-message" class="message">点击开始游戏！</div>
+        </div>
+
+        <div class="game-board-container">
+            <div id="game-board" class="game-board"></div>
+        </div>
+
+        <div class="game-instructions">
+            <h3>游戏说明</h3>
+            <ul>
+                <li>🖱️ <strong>左键点击</strong>：翻开格子</li>
+                <li>🖱️ <strong>右键点击</strong>：标记/取消标记炸弹</li>
+                <li>🎯 <strong>目标</strong>：找出所有地雷而不踩到炸弹</li>
+                <li>🔢 <strong>数字</strong>：表示周围8个格子中地雷的数量</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
